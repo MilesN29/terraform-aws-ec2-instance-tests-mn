@@ -1,4 +1,4 @@
-# terraform-aws-ec2-instance-tests-{your-initials}
+# terraform-aws-ec2-instance-tests-mn
 
 A Terraform module for creating EC2 instances with integration tests.
 
